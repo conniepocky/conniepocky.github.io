@@ -8,7 +8,3 @@
   <li>Portfolio</li>
   <li>Contact Information</li>
 </ul>
-
-<h2>Blog</h2>
-
-<p>I regularly update my blog (and twitter!) with updates and new projects I am working on to showcase my programming journey :)</p>
