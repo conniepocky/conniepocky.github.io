@@ -2,9 +2,6 @@
 
 <html lang="en">
     <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
         <title>Hi!</title>
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Nunito">
@@ -12,45 +9,51 @@
 
         <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
         <script src="index.js" defer></script>
     </head>
     <body>
 
+        <ul id="navBar">
+            <li id="navbarli"><a href="#portfolio">portfolio</a></li>
+            <li id="navbarli"><a href="#about">about</a></li>
+            <li id="navbarli"><a class="active" href="#home">home</a></li>
+        </ul>
+
         <section id="home">
-            <ul class="navbar">
-                <li><a href="#home">home</a></li>
-                <li><a href="#about">about</a></li>
-                <li><a href="#portfolio">portfolio</a></li>
-            </ul>
-
-            <div class="intro">
+            <span class="cursor">
                 <h1 class="titleText">Hello World<span class="blinking-cursor"></span></h1>
-
-                <h2 class="subtitleText">I'm Connie - Software Developer :)</h2>
-
-                <div class="icons">
-                    <a href="https://github.com/conniepocky"><img src="images/icons8-github-50.png" alt="GitHub"></a>
-
-                    <a href="https://x.com/connie_coding"><img src="images/icons8-twitter-50.png" alt="X (Twitter)"></a>
-
-                    <a href="https://stackoverflow.com/users/10118863/connie"><img src="images/icons8-stack-overflow-50.png" alt="Stack Overflow"></a>
-
-                    <button class="popup" onclick="copyToClipboard()" onmouseleave="outFunc()">
-                        <span class="popuptext" id="myPopup">Copy to clipboard</span>
-                        <img src="images/icons8-mail-50.png" alt="Email">
-                    </button>
+            </span>
+    
+            <h2 class="subtitleText">I'm Connie - Software Developer :)</h2>
+    
+            <div class="icons">
+                <a href="https://github.com/conniepocky"><img src="images/icons8-github-50.png" alt="GitHub"></a>
+    
+                <a href="https://x.com/connie_coding"><img src="images/icons8-twitter-50.png" alt="X (Twitter)"></a>
+    
+                <a href="https://stackoverflow.com/users/10118863/connie"><img src="images/icons8-stack-overflow-50.png" alt="Stack Overflow"></a>
+    
+                <div class="popup" onclick="copyToClipboard()" onmouseout="outFunc()">
+                    <span class="popuptext" id="myPopup">Copy to clipboard</span>
+                    <img src="images/icons8-mail-50.png" alt="Email" onclick="copyToClipboard()">
                 </div>
             </div>
+
+            <br>
         </section>
 
-        <section id="about">
+        <section class="tag" id="about">
+            <div class="bg-image"></div>
+            
             <h1 id="aboutTitle">About <span class="underline">Me</span></h1>
 
-            <h3>Hi! My name is Connie, I'm an 18 year old developer, I started learning to code when I was 6 years old, and since then I have developed a love and passion for everything Computer Science. Currently I am studying Maths, Further Maths, Computer Science and Biology A Levels. Aside from programming I also love cats, music and gaming :-)</h3>
+            <h3>Hi! My name is Connie, I'm an 18 year old developer, I started learning to code when I was 6 years old, and since then I have developed a love and passion for everything Computer Science. Aside from programming I also love cats, music and gaming :-)</h3>
 
             <h2><span class="underline">Languages I use</span></h2>
 
-            <div class="languages">
+            <div class="imagesgrid" style="font-size: 50px;">
                 <i class="devicon-swift-plain"></i>
                 <i class="devicon-clojure-line"></i>
                 <i class="devicon-csharp-plain"></i>
@@ -75,38 +78,55 @@
 
         </section>
 
-        <section id="portfolio">
+        <div id="portfolio">
             <h2 id="portfolioTitle"><span class="underline">Portfolio</span></h2>
-
             <div class="portfolio-grid">
-                <a class="card" href="https://flashback-website.onrender.com/" target="_blank">
-                    <h3>Flashback - Share the Moment</h3>
-                    <p>My first iOS app! Daily prompts to share photos and memories with friends and family.</p>
-                </a>
-
-                <a class="card" href="https://store.steampowered.com/app/2416630/Murder_At_The_House/" target="_blank">
-                    <h3>Murder at The House - Steam Game</h3>
-                    <p>My Steam Game, published July 2023. Programmed using C# and Unity.</p>
-                </a>
-
-                <a class="card" href="https://github.com/conniepocky/breast-cancer-tumour-diagnosis" target="_blank">
-                    <h3>ML Algorithm using K-Nearest Neighbours to detect breast tumours</h3>
-                    <p>ML algorithm using a dataset from Kaggle to classify breast tumours as either benign or malignant.</p>
-                </a>
-
-                <a class="card" href="https://music-mbti.onrender.com/" target="_blank">
-                    <h3>Music MBTI</h3>
-                    <p>Uses your spotify data to get your MBTI personality type.</p>
-                </a>
-
-                <a class="card" href="https://connie19.itch.io/wizard-run" target="_blank">
-                    <h3>Wizard Run</h3>
-                    <p>Online game developed in godot published on itch.io!</p>
-                </a>
+                  <a href="https://flashback-website.onrender.com/" target="_blank" style="text-decoration: none;">
+                    <div class="card">
+                      <div class="header">Flashback - Share the Moment</div>
+                      <div class="container">
+                        <p>My first iOS app! Daily prompts to share photos and memories with friends and family.</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a href="https://store.steampowered.com/app/2416630/Murder_At_The_House/" target="_blank" style="text-decoration: none;">
+                    <div class="card">
+                      <div class="header">Murder at The House - Steam Game</div>
+                      <div class="container">
+                        <p>My Steam Game, published July 2023. Programmed using C# and Unity.</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a href="https://github.com/conniepocky/breast-cancer-tumour-diagnosis" target="_blank" style="text-decoration: none;">
+                    <div class="card">
+                      <div class="header">ML Algorithm using K-Nearest Neighbours to detect breast tumours</div>
+                      <div class="container">
+                        <p>ML algorithm using a dataset from Kaggle to classify breast tumours as either benign or malignant.</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a href="https://music-mbti.onrender.com/" target="_blank" style="text-decoration: none;">
+                    <div class="card">
+                      <div class="header">Music MBTI</div>
+                      <div class="container">
+                        <p>Uses your spotify data to get your MBTI personality type.</p>
+                      </div>
+                    </div>
+                  </a>
+                  <a href="https://connie19.itch.io/wizard-run" target="_blank" style="text-decoration: none;">
+                    <div class="card">
+                      <div class="header">Wizard Run</div>
+                      <div class="container">
+                        <p>Online game developed in godot published on itch.io!</p>
+                      </div>
+                    </div>
+                  </a>
             </div>
-        </section>
+        </div>          
 
-        <footer>Made by <b>Connie</b> 😊</footer>
+        <br>
+
+        <p>Made by <b>Connie</b> 😊</p>
 
     </body>
 </html>
